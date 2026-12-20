@@ -1,7 +1,0 @@
-{
-  "version": "2.5.0",
-  "releaseDate": "2026-12-20T14:26:53.214Z",
-  "zipFilename": "HZ-Motion-Forge-Studio-v2.5.0-win.zip",
-  "sha256": "4b9b0a9470f59ac5d2a7ab8768b0ef7eb91304f6c8811a1d1d8d5e5194a9cdb6",
-  "notes": "H.Z. Motion Forge Studio v2.5.0 — Source-protected Windows release bundle (compiled frontend, pre-bundled Remotion compositions, minified server)."
-}
